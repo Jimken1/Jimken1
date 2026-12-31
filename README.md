@@ -10,7 +10,7 @@ I build web applications, software tools and interactive experiences. I'm partic
 | :--- | :--- | :--- |
 | [Craftnet](https://github.com/Jimken1/CraftnetINC) | A web platform with user onboarding, dashboards, payments and account management. | JavaScript, Supabase, HTML, CSS, SQL |
 | [SewAfrique](https://github.com/Jimken1/Sewafrique) | A portfolio website for a fashion and sewing business. | React, JavaScript, CSS |
-| [Personal portfolio](https://github.com/Jimken1/Jimken1.github.io) | My personal site and a showcase of my development work. | HTML, CSS, JavaScript |
+| [Web portfolio](https://github.com/Jimken1/webdev) | Portfolio design and frontend development. | HTML, CSS, JavaScript |
 | [Game development](https://github.com/Jimken1/game_dev) | A collection of game development experiments and interactive programming projects. | C, C++, Python |
 | [Machine learning](https://github.com/Jimken1/ML) | Applied machine learning experiments, including a solubility prediction project. | Python, Jupyter Notebook |
 
